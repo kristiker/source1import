@@ -2,7 +2,6 @@ import shared.base_utils2 as sh
 from shutil import copyfile
 from pathlib import Path
 from shared.keyvalues1 import KV, VDFDict
-import keyvalues3
 import itertools
 
 OVERWRITE_ASSETS = False
@@ -93,7 +92,7 @@ def main():
                             if key.lower() == "base":
                                 key = "_base"
                             kv3[name][key] = value
-                    keyvalues3.write(kv3, sh.output(propdata, ".vdata"))
+                    sh.write_kv3(kv3, sh.output(propdata, ".vdata"))
                     print("+ Saved scripts/propdata.vdata")
             else:
                 sh.import_context['dest'] = sh.EXPORT_GAME
@@ -185,7 +184,7 @@ class SoundscapeImporter:
                 }
             }
             """
-            keyvalues3.write(dict(data=sndscape_data), sndscape_file)
+            sh.write_kv3(dict(data=sndscape_data), sndscape_file)
             print("+ Saved", sndscape_file.local)
         return sndscape_folder
 
@@ -379,7 +378,7 @@ def ImportGameSounds(asset_path: Path):
             out_kv[out_k] = out_v
 
         if sh.SBOX:
-            keyvalues3.write(dict(data=sound_data), sound_file)
+            sh.write_kv3(dict(data=sound_data), sound_file)
             print("+ Saved", sound_file.local)
         else:
             if out_kv == dict(type='src1_3d'):  # empty
@@ -396,7 +395,7 @@ def ImportGameSounds(asset_path: Path):
     if sh.SBOX:
         return out_sound_folder
     else:
-        keyvalues3.write(kv3, vsndevts_file)
+        sh.write_kv3(kv3, vsndevts_file)
 
         print("+ Saved", vsndevts_file.local)
         return vsndevts_file
@@ -486,7 +485,7 @@ def ImportSurfaceProperties(asset_path: Path):
                 surface_data["Sounds"][key] = value
 
         if sh.SBOX:
-            keyvalues3.write(dict(data=surface_data), surface_file)
+            sh.write_kv3(dict(data=surface_data), surface_file)
             print("+ Saved", surface_file.local)
         else:
             # Add default base
@@ -503,7 +502,7 @@ def ImportSurfaceProperties(asset_path: Path):
     if sh.SBOX:
         return surface_folder
     else:
-        keyvalues3.write(vsurf, vsurf_file)
+        sh.write_kv3(vsurf, vsurf_file)
         print("+ Saved", vsurf_file.local)
 
         return vsurf_file, vsurf['SurfacePropertiesList']
@@ -545,7 +544,7 @@ class VsurfManifestHandler:
                     continue
                 vsurf['SurfacePropertiesList'].append(surfaceproperty)
 
-        keyvalues3.write(vsurf, vsurf_path)
+        sh.write_kv3(vsurf, vsurf_path)
         print("+ Saved", vsurf_path.local)
 
 if __name__ == '__main__':

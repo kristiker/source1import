@@ -3,6 +3,7 @@ import shutil
 from typing import Literal, Type, Union
 import shared.base_utils2 as sh
 import keyvalues3 as kv3
+from uuid import UUID
 from pathlib import Path
 from itertools import tee
 from srctools import smd
@@ -93,10 +94,11 @@ def main():
 
 
 def ImportMDLtoVMDL(mdl_path: Path):
+    vmdl_path = mdl_path.with_suffix('.vmdl')
     vmdl = dict(
         m_sMDLFilename = ("../"*SAMPBOX) + mdl_path.local.as_posix()
     )
-    kv3.write(vmdl, mdl_path.with_suffix('.vmdl'))
+    sh.write_kv3(vmdl, vmdl_path)
     print('+ Generated', vmdl_path.local)
     return vmdl_path
 
@@ -614,19 +616,21 @@ def ImportQCtoVMDL(qc_path: Path):
             )
             vmdl_prefab.add_to_appropriate_list(animfile)
 
-        kv3.write(vmdl_prefab, out_vmdl_prefab_path)
+        sh.write_kv3(vmdl_prefab, out_vmdl_prefab_path, format=modeldoc_format())
         print('+ Saved prefab', out_vmdl_prefab_path.local)
 
     if len(skeleton.children):
         vmdl.rootNode.add_nodes(skeleton)
         
-    kv3.write(vmdl, out_vmdl_path)
+    sh.write_kv3(vmdl, out_vmdl_path, format=modeldoc_format())
     print('+ Saved', out_vmdl_path.local)
 
 
-from dataclasses import dataclass, asdict
-
-
+def modeldoc_format():
+    return kv3.Format(
+        'source1imported',
+        UUID('3cec427c-1b0e-4d48-a90a-0436f33a6041' if sh.SBOX else 'fb63b6ca-f435-4aa0-a2c7-c66ddc651dca')
+    )
 
 if __name__ == "__main__":
     # TODO: Don't ask for src1?

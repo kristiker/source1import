@@ -259,7 +259,7 @@ class ModelDoc:
                 return basecontainer
 
     def __post_init__(self):
-        self.base_lists: dict[Type[_BaseNode], _BaseNode] = field(default_factory=dict, init=False)
+        self.base_lists: dict[Type[_BaseNode], _BaseNode] = {}
 
     def add_to_appropriate_list(self, node: _Node):
         """
@@ -272,6 +272,6 @@ class ModelDoc:
                 raise RuntimeError(f"Don't know where {type(node)} belongs.")
             container = container_type()
             self.base_lists[container_type] = container
-            self.root.add_nodes(container)
+            self.rootNode.add_nodes(container)
         
         container.add_nodes(node)
