@@ -10,6 +10,13 @@ try:
     from keyvalues1 import KV
 except ImportError:
     from shared.keyvalues1 import KV
+import keyvalues3 as kv3
+
+KV3_FORMAT_SOURCE1IMPORTED = kv3.Format("source1imported", kv3.FORMAT_GENERIC.version)
+
+def write_kv3(value, path: Path, format: kv3.Format = KV3_FORMAT_SOURCE1IMPORTED):
+    """Write a KV3 text file. Accepts a dict, a dataclass, or any other kv3 value."""
+    kv3.write(value, str(path), format=format)
 
 import argparse
 arg_parser = argparse.ArgumentParser(usage = "-i <s1gameinfodir> -e <s2 mod>")

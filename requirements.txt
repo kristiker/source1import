@@ -2,6 +2,9 @@
 Pillow
 numpy
 
+# Particles, prop_data
+keyvalues3==0.7
+
 # Maps
 vdf
 dataclassy==0.10.4
