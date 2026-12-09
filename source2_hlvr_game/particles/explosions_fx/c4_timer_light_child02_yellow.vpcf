@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/particle_anamorphic_lens.vmat"
 			VisibilityInputs = 
@@ -16,48 +16,44 @@
 			}
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_flFadeOutTimeMin = 0.03
 			m_flFadeOutTimeMax = 0.03
 			m_bProportional = false
 			m_bEaseInAndOut = false
 		},
-		{
+				{
 			_class = "C_OP_PositionLock"
 			m_bLockRot = true
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMax = 0.2
 			m_fLifetimeMin = 0.2
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nParticlesToEmit = 1
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 5
 	m_nInitialParticles = 1

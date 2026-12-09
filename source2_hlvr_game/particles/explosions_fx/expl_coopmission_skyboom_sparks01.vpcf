@@ -4,45 +4,43 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderTrails"
 			m_hMaterial = resource:"materials/particle/particle_spark.vmat"
 			m_flMinLength = 4.0
 			m_flLengthFadeInTime = 0.5
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 			m_Gravity = [0.0, 0.0, -80.0]
 			m_fDrag = 0.0715
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_flFadeOutTimeMin = 0.3
 			m_flFadeOutTimeMax = 0.5
 		},
-		{
+				{
 			_class = "C_OP_InterpolateRadius"
 			m_flStartScale = 0.05
 			m_flEndScale = 0.25
 			m_flBias = 0.75
 		},
-		{
+				{
 			_class = "C_OP_ColorInterpolate"
 			m_flFadeStartTime = 0.75
 			m_ColorFade = [0, 0, 0, 255]
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_vecDistanceBiasAbs = [0.0, 0.0, 1.0]
 			m_fSpeedMin = 200.0
@@ -50,41 +48,39 @@
 			m_LocalCoordinateSystemSpeedMin = [0.0, 0.0, 10.0]
 			m_LocalCoordinateSystemSpeedMax = [0.0, 0.0, 200.0]
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMin = 0.75
 			m_fLifetimeMax = 2.25
 		},
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 			m_nAlphaMin = 128
 		},
-		{
+				{
 			_class = "C_INIT_RandomColor"
 			m_ColorMax = [255, 121, 48, 255]
 			m_ColorMin = [255, 217, 38, 255]
 		},
-		{
+				{
 			_class = "C_INIT_RandomRadius"
 			m_flRadiusMax = 3.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomTrailLength"
 			m_flMaxLength = 0.0085
 			m_flMinLength = 0.0025
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_flStartTime = 0.01
 			m_nMaxEmittedPerFrame = 64
 			m_nParticlesToEmit = 64
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 100
 	m_flConstantRadius = 64.0

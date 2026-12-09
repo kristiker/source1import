@@ -4,38 +4,37 @@
 	_class = "CParticleSystemDefinition"
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_snow06a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_clumps03a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_snow07a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_snow04a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_snowcore06a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_snow08a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_snow09b.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_snow03a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_distort01b.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_core04b.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 1
 	m_BoundingBoxMin = [-128.0, -128.0, -32.0]

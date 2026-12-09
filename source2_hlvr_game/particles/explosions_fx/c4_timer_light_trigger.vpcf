@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/particle_flares/particle_flare_001_nodepth_noz.vmat"
 			VisibilityInputs = 
@@ -14,60 +14,55 @@
 			}
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_bEaseInAndOut = false
 			m_bProportional = false
 			m_flFadeOutTimeMax = 1.0
 			m_flFadeOutTimeMin = 1.0
 		},
-		{
+				{
 			_class = "C_OP_PositionLock"
 			m_bLockRot = true
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMax = 2.0
 			m_fLifetimeMin = 2.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomRadius"
 			m_flRadiusMin = 16.0
 			m_flRadiusMax = 16.0
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nParticlesToEmit = 1
 		},
 	]
-
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/c4_timer_light_trigger_child01.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 5
 	m_nInitialParticles = 1

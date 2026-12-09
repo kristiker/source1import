@@ -6,12 +6,12 @@
 		note = ""
 		children = 
 		[
-			{
+						{
 				_class = "MaterialGroupList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "DefaultMaterialGroup"
 						note = ""
 						children = []
@@ -21,14 +21,13 @@
 						global_default_material = ""
 					},
 				]
-
 			},
-			{
+						{
 				_class = "RenderMeshList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "RenderMeshFile"
 						note = ""
 						children = []
@@ -48,21 +47,20 @@
 						}
 					},
 				]
-
 			},
-			{
+						{
 				_class = "PrefabList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "Prefab"
 						note = ""
 						children = []
 						name = ""
 						target_file = "models/v_models/bones_scripts/definebones.vmdl_prefab"
 					},
-					{
+										{
 						_class = "Prefab"
 						note = ""
 						children = []
@@ -70,14 +68,13 @@
 						target_file = "models/v_models/bones_scripts/bonemerge.vmdl_prefab"
 					},
 				]
-
 			},
-			{
+						{
 				_class = "AttachmentList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "Attachment"
 						note = ""
 						children = []
@@ -89,14 +86,13 @@
 						ignore_rotation = false
 					},
 				]
-
 			},
-			{
+						{
 				_class = "WeightListList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "WeightList"
 						note = ""
 						children = []
@@ -104,16 +100,15 @@
 						default_weight = 0.0
 						weights = 
 						[
-							{
+														{
 								bone = "Valvebiped_Bip01"
 								weight = "1.0"
 							},
 						]
-
 						master_morph_weight = -1.0
 						morph_weights = []
 					},
-					{
+										{
 						_class = "WeightList"
 						note = ""
 						children = []
@@ -121,24 +116,22 @@
 						default_weight = 0.0
 						weights = 
 						[
-							{
+														{
 								bone = "Valvebiped_Bip01"
 								weight = "1.0"
 							},
 						]
-
 						master_morph_weight = -1.0
 						morph_weights = []
 					},
 				]
-
 			},
-			{
+						{
 				_class = "AnimationList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -162,7 +155,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -186,7 +179,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -210,7 +203,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -234,7 +227,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -258,12 +251,12 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = 
 						[
-							{
+														{
 								_class = "AnimEvent"
 								note = "1"
 								children = []
@@ -275,7 +268,6 @@
 								}
 							},
 						]
-
 						name = "fire"
 						activity_name = "ACT_VM_PRIMARYATTACK"
 						activity_weight = "1"
@@ -296,12 +288,12 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = 
 						[
-							{
+														{
 								_class = "AnimEvent"
 								note = "1"
 								children = []
@@ -313,7 +305,6 @@
 								}
 							},
 						]
-
 						name = "fire_layer"
 						activity_name = "ACT_VM_PRIMARYATTACK_LAYER"
 						activity_weight = "1"
@@ -334,12 +325,12 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = 
 						[
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.ClipOut"
 								children = []
@@ -351,7 +342,7 @@
 									name = "AK47.ClipOut"
 								}
 							},
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.ClipIn"
 								children = []
@@ -363,7 +354,7 @@
 									name = "AK47.ClipIn"
 								}
 							},
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.ClipLocked"
 								children = []
@@ -375,7 +366,7 @@
 									name = "AK47.ClipLocked"
 								}
 							},
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.SlideBack"
 								children = []
@@ -387,7 +378,7 @@
 									name = "AK47.SlideBack"
 								}
 							},
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.SlideForward"
 								children = []
@@ -400,7 +391,6 @@
 								}
 							},
 						]
-
 						name = "reload"
 						activity_name = "ACT_VM_RELOAD"
 						activity_weight = "1"
@@ -421,12 +411,12 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = 
 						[
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.ClipOut"
 								children = []
@@ -438,7 +428,7 @@
 									name = "AK47.ClipOut"
 								}
 							},
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.ClipIn"
 								children = []
@@ -450,7 +440,7 @@
 									name = "AK47.ClipIn"
 								}
 							},
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.ClipLocked"
 								children = []
@@ -462,7 +452,7 @@
 									name = "AK47.ClipLocked"
 								}
 							},
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.SlideBack"
 								children = []
@@ -474,7 +464,7 @@
 									name = "AK47.SlideBack"
 								}
 							},
-							{
+														{
 								_class = "AnimEvent"
 								note = "AK47.SlideForward"
 								children = []
@@ -487,7 +477,6 @@
 								}
 							},
 						]
-
 						name = "reload_layer"
 						activity_name = "ACT_VM_RELOAD_LAYER"
 						activity_weight = "1"
@@ -508,7 +497,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -532,7 +521,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -556,7 +545,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -580,7 +569,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -604,7 +593,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -628,7 +617,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -652,7 +641,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -676,7 +665,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -700,7 +689,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -724,7 +713,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -748,7 +737,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -772,7 +761,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -796,7 +785,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -820,7 +809,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -845,11 +834,9 @@
 						anim_hold_list = []
 					},
 				]
-
 				default_root_bone_name = ""
 			},
 		]
-
 		model_archetype = ""
 		primary_associated_entity = ""
 		anim_graph_name = ""

@@ -6,12 +6,12 @@
 		note = ""
 		children = 
 		[
-			{
+						{
 				_class = "MaterialGroupList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "DefaultMaterialGroup"
 						note = ""
 						children = []
@@ -21,14 +21,13 @@
 						global_default_material = ""
 					},
 				]
-
 			},
-			{
+						{
 				_class = "RenderMeshList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "RenderMeshFile"
 						note = ""
 						children = []
@@ -48,14 +47,13 @@
 						}
 					},
 				]
-
 			},
-			{
+						{
 				_class = "AnimationList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -80,15 +78,14 @@
 						anim_hold_list = []
 					},
 				]
-
 				default_root_bone_name = ""
 			},
-			{
+						{
 				_class = "PhysicsShapeList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "PhysicsHullFile"
 						note = ""
 						children = []
@@ -113,14 +110,13 @@
 						}
 					},
 				]
-
 			},
-			{
+						{
 				_class = "GameDataList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "GenericGameData"
 						note = ""
 						children = []
@@ -130,18 +126,16 @@
 						{
 							base = "Metal.LargeHealth"
 							allowstatic = "1"
-							dmg.bullets = "0"
-							dmg.fire = "0"
-							dmg.club = ".35"
+							"dmg.bullets" = "0"
+							"dmg.fire" = "0"
+							"dmg.club" = ".35"
 							multiplayer_break = "both"
 							BlockLOS = "1"
 						}
 					},
 				]
-
 			},
 		]
-
 		model_archetype = "static_prop_model"
 		primary_associated_entity = "prop_static"
 		anim_graph_name = ""

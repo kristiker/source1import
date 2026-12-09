@@ -4,26 +4,25 @@
 	_class = "CParticleSystemDefinition"
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_smoke03e.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_core06b.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_smoke07b.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_smoke07c.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_distort01c.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_screen_smokegrenade_new.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 1
 	m_BoundingBoxMin = [-200.0, -200.0, -20.0]

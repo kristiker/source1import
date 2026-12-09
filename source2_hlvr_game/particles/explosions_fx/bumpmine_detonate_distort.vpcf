@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/warp5_explosion.vmat"
 			VisibilityInputs = 
@@ -18,69 +18,65 @@
 			m_flAnimationRate = 2.0
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 			m_fDrag = 0.05
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_flFadeBias = 0.9
 			m_bEaseInAndOut = false
 			m_flFadeOutTimeMax = 1.0
 			m_flFadeOutTimeMin = 0.8
 		},
-		{
+				{
 			_class = "C_OP_InterpolateRadius"
 			m_flEndScale = 1.25
 			m_flStartScale = 0.1
 			m_flBias = 0.7
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMax = 0.4
 			m_fLifetimeMin = 0.3
 		},
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 			m_nAlphaMax = 250
 			m_nAlphaMin = 220
 		},
-		{
+				{
 			_class = "C_INIT_PositionOffset"
 			m_bProportional = true
 			m_bLocalCoords = true
 			m_OffsetMax = [0.0, 0.0, 1.0]
 			m_OffsetMin = [0.0, 0.0, 1.0]
 		},
-		{
+				{
 			_class = "C_INIT_VelocityRandom"
 			m_LocalCoordinateSystemSpeedMax = [0.0, 0.0, 120.0]
 			m_LocalCoordinateSystemSpeedMin = [0.0, 0.0, 100.0]
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nMaxEmittedPerFrame = 1
 			m_nParticlesToEmit = 1
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 1
 	m_BoundingBoxMin = [-24.0, -24.0, -24.0]

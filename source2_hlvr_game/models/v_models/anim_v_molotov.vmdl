@@ -6,19 +6,19 @@
 		note = ""
 		children = 
 		[
-			{
+						{
 				_class = "PrefabList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "Prefab"
 						note = ""
 						children = []
 						name = ""
 						target_file = "models/v_models/qcis/definebones.vmdl_prefab"
 					},
-					{
+										{
 						_class = "Prefab"
 						note = ""
 						children = []
@@ -26,14 +26,13 @@
 						target_file = "models/v_models/qcis/bonemerge.vmdl_prefab"
 					},
 				]
-
 			},
-			{
+						{
 				_class = "WeightListList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "WeightList"
 						note = ""
 						children = []
@@ -41,24 +40,22 @@
 						default_weight = 0.0
 						weights = 
 						[
-							{
+														{
 								bone = "Valvebiped_Bip01"
 								weight = "1.0"
 							},
 						]
-
 						master_morph_weight = -1.0
 						morph_weights = []
 					},
 				]
-
 			},
-			{
+						{
 				_class = "AnimationList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -82,7 +79,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -106,7 +103,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -130,7 +127,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -154,7 +151,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -178,7 +175,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -202,7 +199,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -226,7 +223,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -250,7 +247,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -274,7 +271,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -298,7 +295,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -322,7 +319,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -346,7 +343,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -370,12 +367,12 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = 
 						[
-							{
+														{
 								_class = "AnimEvent"
 								note = "Molotov.ItemPickupExtend"
 								children = []
@@ -388,7 +385,6 @@
 								}
 							},
 						]
-
 						name = "eq_molotov_ItemPickup_extend_layer"
 						activity_name = "ACT_VM_ITEMPICKUP_EXTEND_MOLOTOV_LAYER"
 						activity_weight = "1"
@@ -409,7 +405,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -433,12 +429,12 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = 
 						[
-							{
+														{
 								_class = "AnimEvent"
 								note = "Molotov.ItemPickupRetract"
 								children = []
@@ -451,7 +447,6 @@
 								}
 							},
 						]
-
 						name = "eq_molotov_ItemPickup_retract_layer"
 						activity_name = "ACT_VM_ITEMPICKUP_RETRACT_MOLOTOV_LAYER"
 						activity_weight = "1"
@@ -472,7 +467,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -496,7 +491,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -520,7 +515,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -544,12 +539,12 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = 
 						[
-							{
+														{
 								_class = "AnimEvent"
 								note = "Molotov.HelpingHandExtend"
 								children = []
@@ -562,7 +557,6 @@
 								}
 							},
 						]
-
 						name = "eq_molotov_HelpingHand_extend_layer"
 						activity_name = "ACT_VM_HELPINGHAND_EXTEND_MOLOTOV_LAYER"
 						activity_weight = "1"
@@ -583,7 +577,7 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = []
@@ -607,12 +601,12 @@
 						reverse = false
 						anim_hold_list = []
 					},
-					{
+										{
 						_class = "AnimFile"
 						note = ""
 						children = 
 						[
-							{
+														{
 								_class = "AnimEvent"
 								note = "Molotov.HelpingHandRetract"
 								children = []
@@ -625,7 +619,6 @@
 								}
 							},
 						]
-
 						name = "eq_molotov_HelpingHand_retract_layer"
 						activity_name = "ACT_VM_HELPINGHAND_RETRACT_MOLOTOV_LAYER"
 						activity_weight = "1"
@@ -647,11 +640,9 @@
 						anim_hold_list = []
 					},
 				]
-
 				default_root_bone_name = ""
 			},
 		]
-
 		model_archetype = ""
 		primary_associated_entity = ""
 		anim_graph_name = ""

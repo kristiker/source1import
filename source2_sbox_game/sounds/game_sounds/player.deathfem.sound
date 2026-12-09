@@ -8,7 +8,17 @@
 		pitch = 1.0
 		pitchrandom = 0.0
 		distancemax = 2000.0
-		sounds = ["sounds/player/death_fem_01.vsnd", "sounds/player/death_fem_02.vsnd", "sounds/player/death_fem_03.vsnd", "sounds/player/death_fem_04.vsnd", "sounds/player/death_fem_05.vsnd", "sounds/player/death_fem_06.vsnd", "sounds/player/death_fem_07.vsnd", "sounds/player/death_fem_08.vsnd"]
+		sounds = 
+		[
+			"sounds/player/death_fem_01.vsnd",
+			"sounds/player/death_fem_02.vsnd",
+			"sounds/player/death_fem_03.vsnd",
+			"sounds/player/death_fem_04.vsnd",
+			"sounds/player/death_fem_05.vsnd",
+			"sounds/player/death_fem_06.vsnd",
+			"sounds/player/death_fem_07.vsnd",
+			"sounds/player/death_fem_08.vsnd",
+		]
 		selectionmode = "0"
 	}
 }

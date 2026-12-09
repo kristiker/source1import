@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/particle_flares/particle_flare_004b_mod_ob.vmat"
 			VisibilityInputs = 
@@ -13,72 +13,68 @@
 			}
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_InterpolateRadius"
 			m_flEndScale = 0.75
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeIn"
 			m_bProportional = false
 			m_flFadeInTimeMax = 0.2
 			m_flFadeInTimeMin = 0.1
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_bEaseInAndOut = false
 			m_bProportional = false
 			m_flFadeOutTimeMin = 1.25
 			m_flFadeOutTimeMax = 1.5
 		},
-		{
+				{
 			_class = "C_OP_BasicMovement"
 			m_Gravity = [0.0, 0.0, 20.0]
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_fRadiusMax = 10.0
 			m_fSpeedMin = 0.1
 			m_fSpeedMax = 1.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMin = 1.2
 			m_fLifetimeMax = 1.2
 		},
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 			m_nAlphaMin = 180
 			m_nAlphaMax = 200
 		},
-		{
+				{
 			_class = "C_INIT_RandomColor"
 			m_ColorMax = [249, 218, 11, 255]
 		},
-		{
+				{
 			_class = "C_INIT_PositionOffset"
 			m_OffsetMax = [0.0, 0.0, 15.0]
 			m_OffsetMin = [0.0, 0.0, 10.0]
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nParticlesToEmit = 10
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 1
 	m_flConstantRadius = 900.0

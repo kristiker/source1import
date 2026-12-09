@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/vistasmokev1/vistasmokev1_smokegrenade.vmat"
 			VisibilityInputs = 
@@ -18,48 +18,46 @@
 			m_nOrientationType = 1
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_InterpolateRadius"
 			m_flBias = 0.3
 			m_flEndScale = 1.9
 			m_flStartScale = 2.0
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeIn"
 			m_bProportional = false
 			m_flFadeInTimeMax = 0.5
 			m_flFadeInTimeMin = 0.3
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_flFadeOutTimeMax = 3.2
 			m_flFadeOutTimeMin = 2.9
 			m_bProportional = false
 			m_bEaseInAndOut = false
 		},
-		{
+				{
 			_class = "C_OP_Spin"
 			m_nSpinRateDegrees = 2
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMax = 18.0
 			m_fLifetimeMin = 18.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomRotation"
 		},
-		{
+				{
 			_class = "C_INIT_RandomColor"
 			m_nTintBlendMode = 4
 			m_flTintPerc = 0.2
@@ -68,27 +66,26 @@
 			m_TintMin = [77, 77, 77, 255]
 			m_TintMax = [86, 86, 86, 255]
 		},
-		{
+				{
 			_class = "C_INIT_RandomRadius"
 			m_flRadiusMax = 39.0
 			m_flRadiusMin = 36.0
 		},
-		{
+				{
 			_class = "C_INIT_RingWave"
 			m_bEvenDistribution = true
 			m_flThickness = 34.0
 			m_flInitialRadius = 74.0
 		},
-		{
+				{
 			_class = "C_INIT_PositionOffset"
 			m_OffsetMax = [0.0, 0.0, 62.0]
 			m_OffsetMin = [0.0, 0.0, 62.0]
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nParticlesToEmit = 
 			{
@@ -98,7 +95,6 @@
 			}
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 104
 	m_BoundingBoxMin = [-40.0, -40.0, -40.0]

@@ -4,20 +4,19 @@
 	_class = "CParticleSystemDefinition"
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/expl_coopmission_skyboom_smk01.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/expl_coopmission_skyboom_shrapnel.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/expl_coopmission_skyboom_sparks01.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/expl_coopmission_skyboom_core.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 0
 	m_BoundingBoxMin = [-128.0, -128.0, -32.0]

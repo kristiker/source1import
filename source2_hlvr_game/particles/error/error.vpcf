@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/debug/particleerror.vmat"
 			m_flOpStartFadeInTime = 0.0
@@ -18,10 +18,9 @@
 			m_bAnimateInFPS = false
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 			m_flOpStartFadeInTime = 0.0
 			m_flOpEndFadeInTime = 0.0
@@ -32,7 +31,7 @@
 			m_fDrag = 0.0
 			m_nMaxConstraintPasses = 3
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 			m_flOpStartFadeInTime = 0.0
 			m_flOpEndFadeInTime = 0.0
@@ -41,10 +40,9 @@
 			m_flOpFadeOscillatePeriod = 0.0
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_flOpStartFadeInTime = 0.0
 			m_flOpEndFadeInTime = 0.0
@@ -64,7 +62,7 @@
 			m_LocalCoordinateSystemSpeedMax = [0.0, 0.0, 0.0]
 			m_bUseHighestEndCP = false
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_flOpStartFadeInTime = 0.0
 			m_flOpEndFadeInTime = 0.0
@@ -76,7 +74,6 @@
 			m_fLifetimeRandExponent = 1.0
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 1000
 	m_nInitialParticles = 200

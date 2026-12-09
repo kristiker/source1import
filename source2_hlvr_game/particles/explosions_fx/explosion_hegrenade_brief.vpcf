@@ -4,20 +4,19 @@
 	_class = "CParticleSystemDefinition"
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_shrapnel03a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_sparks01.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_core04b.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_distort01b.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 2
 	m_BoundingBoxMin = [-128.0, -128.0, -32.0]

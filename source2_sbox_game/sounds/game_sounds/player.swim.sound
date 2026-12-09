@@ -8,7 +8,13 @@
 		pitch = 1.0
 		pitchrandom = 0.0
 		distancemax = 2000.0
-		sounds = ["sounds/player/footsteps/slosh1.vsnd", "sounds/player/footsteps/slosh2.vsnd", "sounds/player/footsteps/slosh3.vsnd", "sounds/player/footsteps/slosh4.vsnd"]
+		sounds = 
+		[
+			"sounds/player/footsteps/slosh1.vsnd",
+			"sounds/player/footsteps/slosh2.vsnd",
+			"sounds/player/footsteps/slosh3.vsnd",
+			"sounds/player/footsteps/slosh4.vsnd",
+		]
 		selectionmode = "0"
 	}
 }

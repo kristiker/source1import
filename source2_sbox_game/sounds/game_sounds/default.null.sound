@@ -8,7 +8,10 @@
 		pitch = 1.0
 		pitchrandom = 0.0
 		distancemax = 2000.0
-		sounds = ["sounds/common/null.vsnd"]
+		sounds = 
+		[
+			"sounds/common/null.vsnd",
+		]
 		selectionmode = "0"
 	}
 }

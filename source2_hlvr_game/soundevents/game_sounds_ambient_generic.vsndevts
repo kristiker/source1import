@@ -16,7 +16,7 @@
 		pitch = 1.6
 		pitch_rand_min = 0.6
 	}
-	ambient.steam01 = 
+	"ambient.steam01" = 
 	{
 		type = "src1_3d"
 		vsnd_files = "sounds/ambient/gas/steam_loop1.vsnd"

@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/warp5_explosion.vmat"
 			m_flAnimationRate = 2.0
@@ -18,77 +18,73 @@
 			}
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 			m_fDrag = 0.15
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_flFadeOutTimeMin = 0.8
 			m_flFadeOutTimeMax = 1.0
 			m_bEaseInAndOut = false
 			m_flFadeBias = 0.9
 		},
-		{
+				{
 			_class = "C_OP_Spin"
 			m_nSpinRateDegrees = 2
 		},
-		{
+				{
 			_class = "C_OP_InterpolateRadius"
 			m_flEndScale = 2.0
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 		},
-		{
+				{
 			_class = "C_INIT_RandomRotation"
 			m_bRandomlyFlipDirection = false
 			m_flDegreesMax = 0.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMin = 0.4
 			m_fLifetimeMax = 0.5
 		},
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 			m_nAlphaMin = 120
 			m_nAlphaMax = 150
 		},
-		{
+				{
 			_class = "C_INIT_PositionOffset"
 			m_OffsetMin = [0.0, 0.0, 1.0]
 			m_OffsetMax = [0.0, 0.0, 1.0]
 			m_bLocalCoords = true
 			m_bProportional = true
 		},
-		{
+				{
 			_class = "C_INIT_RandomColor"
 			m_flUpdateThreshold = 128.0
 			m_ColorMax = [255, 181, 136, 255]
 			m_ColorMin = [255, 181, 136, 255]
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nParticlesToEmit = 1
 			m_nMaxEmittedPerFrame = 1
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 1
 	m_BoundingBoxMin = [-24.0, -24.0, -24.0]

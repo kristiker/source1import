@@ -4,32 +4,31 @@
 	_class = "CParticleSystemDefinition"
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/c4_train_ground_glow_02.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/c4_train_ground_smoke_01.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/c4_train_ground_primary_01.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/c4_train_ground_fleks.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/c4_train_ground_low_02.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/c4_train_ground_low_03.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/c4_train_ground_glow_01.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/c4_train_ground_effect_blast.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 0
 	m_flStopSimulationAfterTime = 1000000.0

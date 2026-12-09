@@ -8,7 +8,14 @@
 		pitch = 1.6
 		pitchrandom = 0.6
 		distancemax = 2000.0
-		sounds = ["sounds/ambient/energy/zap1.vsnd", "sounds/ambient/energy/zap2.vsnd", "sounds/ambient/energy/zap3.vsnd", "sounds/ambient/energy/zap7.vsnd", "sounds/ambient/energy/zap8.vsnd"]
+		sounds = 
+		[
+			"sounds/ambient/energy/zap1.vsnd",
+			"sounds/ambient/energy/zap2.vsnd",
+			"sounds/ambient/energy/zap3.vsnd",
+			"sounds/ambient/energy/zap7.vsnd",
+			"sounds/ambient/energy/zap8.vsnd",
+		]
 		selectionmode = "0"
 	}
 }

@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/fluidexplosions/fluidexplosion.vmat"
 			m_flAnimationRate = 300.0
@@ -13,23 +13,22 @@
 			m_bAnimateInFPS = true
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_FadeAndKill"
 			m_flEndFadeOutTime = 0.25
 			m_flEndFadeInTime = 0.0
 			m_flStartFadeOutTime = 0.0
 		},
-		{
+				{
 			_class = "C_OP_InterpolateRadius"
 			m_flStartScale = 0.1
 			m_flEndTime = 0.3
 			m_flEndScale = 2.0
 			m_flBias = 0.8
 		},
-		{
+				{
 			_class = "C_OP_BasicMovement"
 			m_flOpEndFadeInTime = 0.1
 			m_flOpStartFadeOutTime = 0.25
@@ -37,7 +36,7 @@
 			m_Gravity = [0.0, 0.0, 125.0]
 			m_fDrag = 0.175
 		},
-		{
+				{
 			_class = "C_OP_Spin"
 			m_flOpEndFadeOutTime = 45.0
 			m_nOpStrengthScaleSeed = 1564
@@ -51,22 +50,21 @@
 			m_fSpinRateStopTime = 10.0
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_vecDistanceBiasAbs = [0.0, 0.0, 1.0]
 			m_fSpeedMin = 20.0
 			m_fSpeedMax = 50.0
 			m_fSpeedRandExp = 0.75
 		},
-		{
+				{
 			_class = "C_INIT_RandomRotation"
 			m_flDegreesMin = -120.0
 			m_flDegreesMax = 120.0
 		},
-		{
+				{
 			_class = "C_INIT_SequenceLifeTime"
 			m_nOpStrengthScaleSeed = 12314
 			m_flOpStrength = 
@@ -77,41 +75,39 @@
 			}
 			m_flFramerate = 60.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomYawFlip"
 			m_flPercent = 0.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 		},
-		{
+				{
 			_class = "C_INIT_RandomColor"
 			m_ColorMin = [138, 138, 138, 255]
 		},
-		{
+				{
 			_class = "C_INIT_VelocityRandom"
 			m_LocalCoordinateSystemSpeedMin = [0.0, 0.0, 175.0]
 			m_LocalCoordinateSystemSpeedMax = [0.0, 0.0, 250.0]
 		},
-		{
+				{
 			_class = "C_INIT_PositionOffset"
 			m_OffsetMax = [0.0, 0.0, 4.0]
 		},
-		{
+				{
 			_class = "C_INIT_RandomRadius"
 			m_flRadiusMin = 46.0
 			m_flRadiusMax = 54.0
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nParticlesToEmit = 3
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 180
 	m_BoundingBoxMin = [-900.0, 1200.0, -200.0]

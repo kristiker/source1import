@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/spray1/spray1.vmat"
 			m_flOpStrength = 
@@ -18,10 +18,9 @@
 			m_flAnimationRate = 45.0
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 			m_flOpStrength = 
 			{
@@ -33,7 +32,7 @@
 			m_fDrag = 0.025
 			m_Gravity = [0.0, 0.0, -180.0]
 		},
-		{
+				{
 			_class = "C_OP_Spin"
 			m_flOpStrength = 
 			{
@@ -45,7 +44,7 @@
 			m_fSpinRateStopTime = 1.0
 			m_nSpinRateDegrees = 4
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_flOpStrength = 
 			{
@@ -56,7 +55,7 @@
 			m_flOpTimeOffsetMax = 1.0
 			m_flFadeOutTimeMin = 0.125
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 			m_flOpStrength = 
 			{
@@ -66,16 +65,15 @@
 			}
 			m_flOpTimeOffsetMax = 1.0
 		},
-		{
+				{
 			_class = "C_OP_InterpolateRadius"
 			m_flBias = 0.9
 			m_flEndScale = 2.2
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_RandomSequence"
 			m_flOpStrength = 
 			{
@@ -86,7 +84,7 @@
 			m_flOpTimeOffsetMax = 1.0
 			m_nSequenceMax = 2
 		},
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_flOpStrength = 
 			{
@@ -101,7 +99,7 @@
 			m_fSpeedMax = 50.0
 			m_fRadiusMax = 2.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomRadius"
 			m_flOpStrength = 
 			{
@@ -113,7 +111,7 @@
 			m_flRadiusMax = 11.0
 			m_flRadiusMin = 9.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomRotation"
 			m_flOpStrength = 
 			{
@@ -123,7 +121,7 @@
 			}
 			m_flOpTimeOffsetMax = 1.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 			m_flOpStrength = 
 			{
@@ -135,7 +133,7 @@
 			m_nAlphaMin = 80
 			m_nAlphaMax = 128
 		},
-		{
+				{
 			_class = "C_INIT_SequenceLifeTime"
 			m_flOpStrength = 
 			{
@@ -146,7 +144,7 @@
 			m_flOpTimeOffsetMax = 1.0
 			m_flFramerate = 40.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomYawFlip"
 			m_flOpStrength = 
 			{
@@ -156,7 +154,7 @@
 			}
 			m_flOpTimeOffsetMax = 1.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomColor"
 			m_nTintBlendMode = 4
 			m_TintMin = [68, 68, 68, 0]
@@ -172,10 +170,9 @@
 			m_ColorMin = [194, 189, 156, 255]
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_flOpStrength = 
 			{
@@ -188,7 +185,6 @@
 			m_nParticlesToEmit = 4
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 16
 }

@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/feathers/feather.vmat"
 			VisibilityInputs = 
@@ -14,20 +14,18 @@
 			}
 		},
 	]
-
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/critters/chicken/chicken_impact_burst.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/critters/chicken/chicken_goop.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/critters/chicken/chicken_crumble_death.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 128
 	m_BoundingBoxMin = [-4.0, -4.0, -4.0]

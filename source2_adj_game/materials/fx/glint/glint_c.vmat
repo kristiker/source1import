@@ -3,6 +3,7 @@
 	shader	"vr_complex.vfx"
 	F_UNLIT	"1"
 	TextureColor	"materials/fx/glint/glint01.tga"
+	F_VERTEX_COLOR	"1"
 	F_TRANSLUCENT	"1"
 	TextureTranslucency	"materials/fx/glint/glint01_a_trans.tga"
 	F_DISABLE_Z_BUFFERING	"1"

@@ -4,23 +4,22 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/particle_ring_wave_12.vmat"
 			m_flAnimationRate = 0.0
 			m_nOrientationType = 2
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_flFadeBias = 0.8
 			m_bEaseInAndOut = false
@@ -28,27 +27,26 @@
 			m_flFadeOutTimeMax = 0.75
 			m_flFadeOutTimeMin = 0.5
 		},
-		{
+				{
 			_class = "C_OP_InterpolateRadius"
 			m_flBias = 0.8
 			m_flStartScale = 0.1
 			m_flEndScale = 12.0
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_fRadiusMax = 1.0
 			m_vecDistanceBias = [1.0, 1.0, 0.0]
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMin = 0.75
 			m_fLifetimeMax = 1.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomColor"
 			m_TintMax = [134, 139, 142, 255]
 			m_TintMin = [64, 69, 72, 255]
@@ -56,35 +54,33 @@
 			m_ColorMax = [64, 69, 72, 255]
 			m_flTintPerc = 0.4
 		},
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 			m_nAlphaMin = 60
 			m_nAlphaMax = 60
 		},
-		{
+				{
 			_class = "C_INIT_RandomRadius"
 			m_flRadiusMin = 16.0
 			m_flRadiusMax = 24.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomYawFlip"
 		},
-		{
+				{
 			_class = "C_INIT_PositionOffset"
 			m_OffsetMin = [0.0, 0.0, 0.1]
 			m_OffsetMax = [0.0, 0.0, 0.1]
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_ContinuousEmitter"
 			m_flEmissionDuration = 0.2
 			m_flEmitRate = 500.0
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 1
 	m_flConstantRadius = 10.0

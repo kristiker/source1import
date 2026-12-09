@@ -4,23 +4,22 @@
 	_class = "CParticleSystemDefinition"
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/bumpmine_detonate_distort.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/bumpmine_detonate_splash_up.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/bumpmine_detonate_sparks.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_child_shrapnel03a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/bumpmine_detonate_ring.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 2
 	m_BoundingBoxMin = [-128.0, -128.0, -32.0]

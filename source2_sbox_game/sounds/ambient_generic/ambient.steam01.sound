@@ -8,7 +8,10 @@
 		pitch = 1.0
 		pitchrandom = 0.0
 		distancemax = 2000.0
-		sounds = ["sounds/ambient/gas/steam_loop1.vsnd"]
+		sounds = 
+		[
+			"sounds/ambient/gas/steam_loop1.vsnd",
+		]
 		selectionmode = "0"
 	}
 }

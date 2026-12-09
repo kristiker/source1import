@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/particle_flares/particle_flare_gray.vmat"
 			VisibilityInputs = 
@@ -17,22 +17,21 @@
 			m_flAnimationRate2 = 0.01
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_BasicMovement"
 		},
-		{
+				{
 			_class = "C_OP_FadeIn"
 			m_flFadeInTimeMax = 4.0
 			m_flFadeInTimeMin = 4.0
 			m_bProportional = false
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_bEaseInAndOut = false
 			m_bProportional = false
@@ -40,18 +39,17 @@
 			m_flFadeOutTimeMin = 0.1
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMin = 10.0
 			m_fLifetimeMax = 10.0
 		},
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_fRadiusMax = 75.0
 			m_vecDistanceBias = [0.0, 1.0, 1.0]
@@ -59,25 +57,22 @@
 			m_bLocalCoords = true
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nMaxEmittedPerFrame = 10
 			m_nParticlesToEmit = 3
 		},
 	]
-
 	m_Constraints = 
 	[
-		{
+				{
 			_class = "C_OP_ConstrainDistance"
 			m_fMaxDistance = 55.0
 			m_bGlobalCenter = true
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 10
 	m_BoundingBoxMin = [-8000.0, -8000.0, -8000.0]

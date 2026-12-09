@@ -2,7 +2,7 @@
 {
 	SurfacePropertiesList = 
 	[
-		{
+				{
 			surfacePropertyName = "default"
 			physics = 
 			{
@@ -42,7 +42,7 @@
 				damagemodifier = 0.5
 			}
 		},
-		{
+				{
 			surfacePropertyName = "solidmetal"
 			physics = 
 			{
@@ -75,7 +75,7 @@
 				penetrationmodifier = 0.27
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metal"
 			base = "solidmetal"
 			physics = 
@@ -93,7 +93,7 @@
 				penetrationmodifier = 0.4
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metal_barrelsoundoverride"
 			base = "metal"
 			audiosounds = 
@@ -106,7 +106,7 @@
 				stepright = "MetalBarrel.StepRight"
 			}
 		},
-		{
+				{
 			surfacePropertyName = "default_silent"
 			base = "default"
 			legacy_import = 
@@ -114,7 +114,7 @@
 				gamematerial = "X"
 			}
 		},
-		{
+				{
 			surfacePropertyName = "player"
 			physics = 
 			{
@@ -128,7 +128,7 @@
 				audioroughnessfactor = 0.0
 			}
 		},
-		{
+				{
 			surfacePropertyName = "jalopytire"
 			base = "jeeptire"
 			physics = 
@@ -136,7 +136,7 @@
 				elasticity = 0.1
 			}
 		},
-		{
+				{
 			surfacePropertyName = "slidingrubbertire_jalopyfront"
 			base = "jalopytire"
 			physics = 
@@ -144,7 +144,7 @@
 				friction = 0.15
 			}
 		},
-		{
+				{
 			surfacePropertyName = "slidingrubbertire_jalopyrear"
 			base = "jalopytire"
 			physics = 
@@ -152,7 +152,7 @@
 				friction = 0.15
 			}
 		},
-		{
+				{
 			surfacePropertyName = "jalopy"
 			base = "metal"
 			audiosounds = 
@@ -162,5 +162,4 @@
 			}
 		},
 	]
-
 }

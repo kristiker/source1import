@@ -4,45 +4,41 @@
 	_class = "CParticleSystemDefinition"
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_SetChildControlPoints"
 			m_nNumControlPoints = 12
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_fRadiusMin = 25.0
 			m_fRadiusMax = 95.0
 			m_vecDistanceBias = [1.0, 1.0, 0.0]
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMin = 0.2
 			m_fLifetimeMax = 0.2
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nParticlesToEmit = 50
 		},
 	]
-
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/screen_blood_splatter_a.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 50
 	m_bShouldSort = false

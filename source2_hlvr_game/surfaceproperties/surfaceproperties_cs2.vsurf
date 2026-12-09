@@ -2,7 +2,7 @@
 {
 	SurfacePropertiesList = 
 	[
-		{
+				{
 			surfacePropertyName = "solidmetal"
 			physics = 
 			{
@@ -35,7 +35,7 @@
 				penetrationmodifier = 0.27
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metal"
 			base = "solidmetal"
 			physics = 
@@ -53,7 +53,7 @@
 				penetrationmodifier = 0.4
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metal_barrelsoundoverride"
 			base = "metal"
 			audiosounds = 
@@ -66,7 +66,7 @@
 				stepright = "MetalBarrel.StepRight"
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metal_vehiclesoundoverride"
 			base = "metal"
 			audiosounds = 
@@ -79,7 +79,7 @@
 				stepright = "MetalVehicle.StepRight"
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metal_survivalcase"
 			base = "metal"
 			audiosounds = 
@@ -97,7 +97,7 @@
 				stepright = "silent.StepRight"
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metal_survivalcase_unpunchable"
 			base = "metal_survivalCase"
 			audiosounds = 
@@ -105,7 +105,7 @@
 				impactsoft = "Survival.ContainerDamageUnpunchable"
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metaldogtags"
 			base = "solidmetal"
 			physics = 
@@ -126,7 +126,7 @@
 				penetrationmodifier = 0.4
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metalgrate"
 			physics = 
 			{
@@ -160,7 +160,7 @@
 				penetrationmodifier = 0.95
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metal_box"
 			base = "solidmetal"
 			physics = 
@@ -183,7 +183,7 @@
 				penetrationmodifier = 0.5
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metal_bouncy"
 			base = "solidmetal"
 			physics = 
@@ -193,7 +193,7 @@
 				density = 10000
 			}
 		},
-		{
+				{
 			surfacePropertyName = "slipperymetal"
 			base = "metal"
 			physics = 
@@ -207,11 +207,11 @@
 				audioroughnessfactor = 0.1
 			}
 		},
-		{
+				{
 			surfacePropertyName = "grate"
 			base = "metalgrate"
 		},
-		{
+				{
 			surfacePropertyName = "metalvent"
 			base = "metal_box"
 			physics = 
@@ -239,7 +239,7 @@
 				penetrationmodifier = 0.6
 			}
 		},
-		{
+				{
 			surfacePropertyName = "metalpanel"
 			base = "metal"
 			physics = 
@@ -267,7 +267,7 @@
 				penetrationmodifier = 0.5
 			}
 		},
-		{
+				{
 			surfacePropertyName = "dirt"
 			physics = 
 			{
@@ -299,7 +299,7 @@
 				penetrationmodifier = 0.6
 			}
 		},
-		{
+				{
 			surfacePropertyName = "mud"
 			base = "dirt"
 			physics = 
@@ -322,7 +322,7 @@
 				gamematerial = 11
 			}
 		},
-		{
+				{
 			surfacePropertyName = "slidingrubbertire_jalopyfront"
 			base = "jalopytire"
 			physics = 
@@ -331,5 +331,4 @@
 			}
 		},
 	]
-
 }

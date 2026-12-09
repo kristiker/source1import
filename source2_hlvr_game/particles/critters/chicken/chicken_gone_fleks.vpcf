@@ -4,7 +4,7 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/impact/fleks2.vmat"
 			VisibilityInputs = 
@@ -14,27 +14,26 @@
 			}
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 			m_fDrag = 0.25
 			m_Gravity = [0.0, 0.0, -55.0]
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_flFadeOutTimeMax = 0.4
 			m_flFadeOutTimeMin = 0.2
 		},
-		{
+				{
 			_class = "C_OP_Spin"
 			m_nSpinRateDegrees = 30
 		},
-		{
+				{
 			_class = "C_OP_OscillateVector"
 			m_flOscAdd = 0.25
 			m_flOscMult = 2.5
@@ -42,7 +41,7 @@
 			m_FrequencyMin = [0.5, 0.5, 0.5]
 			m_RateMax = [0.75, 0.75, 0.25]
 		},
-		{
+				{
 			_class = "C_OP_OscillateScalar"
 			m_nField = 12
 			m_RateMin = -10.0
@@ -50,10 +49,9 @@
 			m_FrequencyMax = 2.0
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_fSpeedMax = 450.0
 			m_vecDistanceBiasAbs = [0.0, 0.0, 1.0]
@@ -62,25 +60,25 @@
 			m_fRadiusMin = 4.0
 			m_fRadiusMax = 10.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomSequence"
 			m_nSequenceMin = 8
 			m_nSequenceMax = 11
 		},
-		{
+				{
 			_class = "C_INIT_RandomScalar"
 			m_flMin = 1.0
 			m_flMax = 2.5
 		},
-		{
+				{
 			_class = "C_INIT_RandomRotation"
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMax = 3.0
 			m_fLifetimeMin = 2.5
 		},
-		{
+				{
 			_class = "C_INIT_RandomColor"
 			m_nTintBlendMode = 4
 			m_flUpdateThreshold = 128.0
@@ -88,25 +86,23 @@
 			m_ColorMax = [156, 118, 102, 255]
 			m_ColorMin = [250, 255, 255, 255]
 		},
-		{
+				{
 			_class = "C_INIT_RandomYawFlip"
 		},
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 			m_nAlphaMin = 160
 			m_nAlphaMax = 220
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nMaxEmittedPerFrame = 44
 			m_nParticlesToEmit = 44
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 128
 	m_BoundingBoxMin = [-4.0, -4.0, -4.0]

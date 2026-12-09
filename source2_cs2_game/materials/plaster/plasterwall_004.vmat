@@ -1,0 +1,10 @@
+"Layer0"
+{
+	shader	"csgo_complex.vfx"
+	TextureColor	"materials/plaster/plasterwall_004.tga"
+	SystemAttributes
+	{
+		PhysicsSurfaceProperties	"Concrete"
+	}
+	TextureRoughness	"materials/default/default_rough_s1import.tga"
+}

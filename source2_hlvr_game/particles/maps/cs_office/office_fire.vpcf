@@ -4,32 +4,31 @@
 	_class = "CParticleSystemDefinition"
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/maps/cs_office/office_child_flame03b.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/maps/cs_office/office_child_glow03a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/maps/cs_office/office_child_flame02b.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/maps/cs_office/office_smoke.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/maps/cs_office/office_child_flame01b.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/maps/cs_office/office_child_glow02b.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/maps/cs_office/office_child_embers01a.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/maps/cs_office/office_child_glow04a.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 640
 	m_flMaxDrawDistance = 10000.0

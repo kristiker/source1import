@@ -4,5 +4,6 @@
 	F_MODULATE_2X	"1"
 	F_BLEND_MODE	"3"
 	TextureColor	"materials/decals/decals_bulletsheet.tga"
+	F_VERTEX_COLOR	"1"
 	F_OVERLAY	"1"
 }

@@ -8,7 +8,12 @@
 		pitch = 1.0
 		pitchrandom = 0.0
 		distancemax = 2000.0
-		sounds = ["sounds/weapons/molotov/molotov_detonate_1_distant.vsnd", "sounds/weapons/molotov/molotov_detonate_2_distant.vsnd", "sounds/weapons/molotov/molotov_detonate_3_distant.vsnd"]
+		sounds = 
+		[
+			"sounds/weapons/molotov/molotov_detonate_1_distant.vsnd",
+			"sounds/weapons/molotov/molotov_detonate_2_distant.vsnd",
+			"sounds/weapons/molotov/molotov_detonate_3_distant.vsnd",
+		]
 		selectionmode = "0"
 	}
 }

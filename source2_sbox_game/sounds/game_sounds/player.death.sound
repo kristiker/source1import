@@ -8,7 +8,15 @@
 		pitch = 1.0
 		pitchrandom = 0.0
 		distancemax = 2000.0
-		sounds = ["sounds/player/death1.vsnd", "sounds/player/death2.vsnd", "sounds/player/death3.vsnd", "sounds/player/death4.vsnd", "sounds/player/death5.vsnd", "sounds/player/death6.vsnd"]
+		sounds = 
+		[
+			"sounds/player/death1.vsnd",
+			"sounds/player/death2.vsnd",
+			"sounds/player/death3.vsnd",
+			"sounds/player/death4.vsnd",
+			"sounds/player/death5.vsnd",
+			"sounds/player/death6.vsnd",
+		]
 		selectionmode = "0"
 	}
 }

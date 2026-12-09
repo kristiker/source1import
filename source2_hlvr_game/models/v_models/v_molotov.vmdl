@@ -6,12 +6,12 @@
 		note = ""
 		children = 
 		[
-			{
+						{
 				_class = "MaterialGroupList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "DefaultMaterialGroup"
 						note = ""
 						children = []
@@ -21,21 +21,20 @@
 						global_default_material = ""
 					},
 				]
-
 			},
-			{
+						{
 				_class = "PrefabList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "Prefab"
 						note = ""
 						children = []
 						name = ""
 						target_file = "models/v_models/qcis/definebones.vmdl_prefab"
 					},
-					{
+										{
 						_class = "Prefab"
 						note = ""
 						children = []
@@ -43,14 +42,13 @@
 						target_file = "models/v_models/qcis/bonemerge.vmdl_prefab"
 					},
 				]
-
 			},
-			{
+						{
 				_class = "AttachmentList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "Attachment"
 						note = ""
 						children = []
@@ -62,14 +60,13 @@
 						ignore_rotation = false
 					},
 				]
-
 			},
-			{
+						{
 				_class = "RenderMeshList"
 				note = ""
 				children = 
 				[
-					{
+										{
 						_class = "RenderMeshFile"
 						note = ""
 						children = []
@@ -89,10 +86,8 @@
 						}
 					},
 				]
-
 			},
 		]
-
 		model_archetype = ""
 		primary_associated_entity = ""
 		anim_graph_name = ""

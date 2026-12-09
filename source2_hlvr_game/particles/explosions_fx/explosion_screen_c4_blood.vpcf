@@ -4,23 +4,22 @@
 	_class = "CParticleSystemDefinition"
 	m_Children = 
 	[
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/explosion_screen_c4_red.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/screen_blood_splatter.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/screen_blood_splatter.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/screen_blood_splatter.vpcf"
 		},
-		{
+				{
 			m_ChildRef = resource:"particles/explosions_fx/screen_blood_splatter.vpcf"
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 30
 	m_bShouldSort = false

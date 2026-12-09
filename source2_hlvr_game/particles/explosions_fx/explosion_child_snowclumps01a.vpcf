@@ -4,64 +4,62 @@
 	_class = "CParticleSystemDefinition"
 	m_Renderers = 
 	[
-		{
+				{
 			_class = "C_OP_RenderSprites"
 			m_hMaterial = resource:"materials/particle/dirt_splash/dirt_splash.vmat"
 			m_flAnimationRate = 0.8
 		},
 	]
-
 	m_Operators = 
 	[
-		{
+				{
 			_class = "C_OP_BasicMovement"
 			m_Gravity = [0.0, 0.0, -400.0]
 		},
-		{
+				{
 			_class = "C_OP_Decay"
 		},
-		{
+				{
 			_class = "C_OP_FadeOut"
 			m_bEaseInAndOut = false
 			m_bProportional = false
 			m_flFadeOutTimeMax = 0.5
 			m_flFadeOutTimeMin = 0.5
 		},
-		{
+				{
 			_class = "C_OP_InterpolateRadius"
 			m_flEndScale = 8.0
 			m_flStartScale = 4.0
 		},
 	]
-
 	m_Initializers = 
 	[
-		{
+				{
 			_class = "C_INIT_CreateWithinSphere"
 			m_LocalCoordinateSystemSpeedMax = [120.0, 120.0, 200.0]
 			m_LocalCoordinateSystemSpeedMin = [-120.0, -120.0, 100.0]
 			m_fSpeedMax = 200.0
 			m_vecDistanceBiasAbs = [0.0, 0.0, 1.0]
 		},
-		{
+				{
 			_class = "C_INIT_RandomRotation"
 		},
-		{
+				{
 			_class = "C_INIT_RandomLifeTime"
 			m_fLifetimeMax = 1.4
 			m_fLifetimeMin = 1.2
 		},
-		{
+				{
 			_class = "C_INIT_RandomAlpha"
 			m_nAlphaMax = 240
 			m_nAlphaMin = 220
 		},
-		{
+				{
 			_class = "C_INIT_RandomRadius"
 			m_flRadiusMin = 3.0
 			m_flRadiusMax = 5.0
 		},
-		{
+				{
 			_class = "C_INIT_RandomColor"
 			m_flLightAmplification = 2.0
 			m_ColorMax = [200, 205, 228, 255]
@@ -70,17 +68,15 @@
 			m_nTintBlendMode = 4
 		},
 	]
-
 	m_Emitters = 
 	[
-		{
+				{
 			_class = "C_OP_InstantaneousEmitter"
 			m_nMaxEmittedPerFrame = 100
 			m_nParticlesToEmit = 50
 			m_flStartTime = 0.1
 		},
 	]
-
 	m_bPreventnamebasedlookup = false
 	m_nMaxParticles = 25
 }
