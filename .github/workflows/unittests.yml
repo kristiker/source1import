@@ -23,10 +23,10 @@ jobs:
         with:
           submodules: true
 
-      - name: Setup Python 3.11
+      - name: Setup Python 3.12
         uses: actions/setup-python@v4.2.0
         with:
-          python-version: 3.11
+          python-version: "3.12"
 
       # Runs a single command using the runners shell
       - name: Dependencies
