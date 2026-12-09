@@ -6,7 +6,7 @@ from typing import Any, Callable, Literal
 from PIL import Image, ImageOps
 
 import shared.base_utils2 as sh
-from shared.base_utils2 import IMPORT_MOD, DOTA2, STEAMVR, HLVR, SBOX, ADJ
+from shared.base_utils2 import IMPORT_MOD, DOTA2, STEAMVR, HLVR, SBOX, ADJ, CS2
 from shared.keyvalues1 import KV
 from shared.material_proxies import ProxiesToDynamicParams
 
@@ -23,9 +23,10 @@ NORMALMAP_G_VTEX_INVERT = True
 
 REPLACE_MISSING_TEXTURES_WITH_DEFAULT = False # valve uses dev/white
 USE_SUGESTED_DEFAULT_ROUGHNESS = True
-SIMPLE_SHADER_WHERE_POSSIBLE = True
+SIMPLE_SHADER_WHERE_POSSIBLE = False
 PRINT_LEGACY_IMPORT = False  # Print vmt inside vmat as reference. Increases file size.
 IGNORE_PROXIES = False
+CSGO_EXPORT_TOUCHSTONE = False # Use *generic shaders when on CS2 Branch
 
 sh.DEBUG = False
 
@@ -67,7 +68,10 @@ def main():
     print('\nSource 2 Material Converter!')
 
     # update branch conditionals
-    globals().update((k,v) for (k, v) in sh.__dict__.items() if k in ("IMPORT_MOD", "DOTA2", "STEAMVR", "HLVR", "SBOX", "ADJ"))
+    globals().update(
+        (k,v) for (k, v) in sh.__dict__.items()
+            if k in ("IMPORT_MOD", "DOTA2", "STEAMVR", "HLVR", "SBOX", "ADJ", "CS2")
+    )
 
     # update translation table based on branch conditions
     global vmt_to_vmat
@@ -232,6 +236,8 @@ class core(str, Enum):
     def __call__(self):
         if HLVR or ADJ:
             return "vr_" + self.name
+        if CS2:
+            return "csgo_" + self.name
         return self.name
     complex = auto()
     simple = auto()
@@ -257,8 +263,38 @@ class adj(str, Enum):
     __call__ = lambda self: self.name
     steampal_2way_blend_mask = auto()
 
-BLENDABLES = (hlvr.vr_simple_2way_blend(), adj.steampal_2way_blend_mask(), sbox.blendable())
-"""shaders that support 2-or-more-way blend"""
+class csgo(str, Enum):
+    __call__ = lambda self: "csgo_" + self.name
+
+    # s1 ported shaders
+    # probably want to use these for s1 materials
+    vertexlitgeneric = auto()
+    lightmappedgeneric = auto()
+    lightmapped_4wayblend = auto()
+    unlitgeneric = auto()
+    refract = auto()
+    decal_modulate = auto()
+    water = auto()
+    moondome = auto()
+    beachfoam = auto()
+
+    # s2 aliases (not always core)
+    simple_2way_blend = auto()
+
+    # econ
+    character = auto()
+    weapon = auto()
+    weapon_sticker = auto()
+
+    # s2 custom
+    environment = auto()
+    water_fancy = auto()
+
+BLENDABLES = (hlvr.vr_simple_2way_blend(),
+            adj.steampal_2way_blend_mask(),
+            csgo.simple_2way_blend(),
+            sbox.blendable())
+"""shaders that support 2-or-more-way blend. TextureA TextureB"""
 
 # keep everything lowercase !!!
 def main_ubershader():
@@ -269,6 +305,10 @@ def main_ubershader():
 def main_blendable():
     if HLVR: return hlvr.vr_simple_2way_blend()
     elif ADJ: return adj.steampal_2way_blend_mask()
+    elif CS2:
+        if CSGO_EXPORT_TOUCHSTONE:
+            return csgo.lightmappedgeneric()
+        return csgo.simple_2way_blend()
     elif SBOX: return sbox.blendable()
     elif DOTA2: return "multiblend"
     else: return main_ubershader()
@@ -276,13 +316,18 @@ def main_blendable():
 def main_water():
     if SBOX: return "water"
     elif DOTA2: return "water_dota"
+    elif CS2:
+        if CSGO_EXPORT_TOUCHSTONE:
+            return csgo.water()
+        return csgo.water_fancy()
     else: return "simple_water"
 
 def static_decal_solution():
-    if STEAMVR:
+    if STEAMVR or CS2:
         return main_ubershader()
     return core.static_overlay()
 
+# not definitive, chooseShader() has the final say
 shaderDict = {
     "black":                "black",
     "sky":                  "sky",
@@ -295,7 +340,7 @@ shaderDict = {
     "customcharacter":      main_ubershader,
     "teeth":                main_ubershader,
     "water":                main_water,
-    #"refract":              "refract",
+    "refract":              csgo.refract,
     "worldvertextransition":main_blendable,
     "lightmapped_4wayblend":main_blendable,  # TODO: Form blendmap from luminance https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend#Controlling_Blendinghttps://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend#Controlling_Blending
     "multiblend":           main_blendable,
@@ -308,21 +353,19 @@ shaderDict = {
     "wireframe_dx9":        "error",
     #"spritecard":           "spritecard",  these are just vtexes with params defined in vpcf renderer - skip
     #"subrect":              "spritecard",  # should we just cut? $Pos "256 0" $Size "256 256" $decalscale 0.25 decals\blood1_subrect.vmt
-    #"weapondecal": weapon sticker
+    "weapondecal":          csgo.weapon_sticker,
     "patch":                main_ubershader, # fallback if include doesn't have one
     #grass
-    #customweapon
+    "customweapon":         csgo.weapon,
     #decalbasetimeslightmapalphablendselfillum
     #screenspace_general
     #sprite
     #nodraw
     #particlesphere
     #shadow
-    #weapondecal
     #eyes
     #flashlight_shadow_decal
     #modulate
-    #weapondecal_dx9
 }
 
 def chooseShader():
@@ -338,9 +381,18 @@ def chooseShader():
 
     if vmt.is_tool_material():
         return "generic"
-
-    if vmt.KeyValues['$beachfoam']:
-        return "csgo_beachfoam"
+    
+    if CSGO_EXPORT_TOUCHSTONE:
+        match vmt.shader:
+            case "lightmappedgeneric" | "worldvertextransition": return main_blendable()
+            case "lightmapped_4wayblend": return csgo.lightmapped_4wayblend()
+            case "vertexlitgeneric": return csgo.vertexlitgeneric()
+            case "unlitgeneric":
+                if vmt.KeyValues["$moondome"] == 1: return csgo.moondome()
+                elif vmt.KeyValues["$beachfoam"] == 1: return csgo.beachfoam()
+                else: return csgo.unlitgeneric()
+            case "character" | "customcharacter": return csgo.character()
+            case "decal_modulate": return csgo.decal_modulate()
 
     if vmt.shader == "decalmodulate":
         if STEAMVR:
@@ -359,7 +411,6 @@ def chooseShader():
 
     return get_shader(max(d, key = d.get))
 
-ignoreList = [ "dx9", "dx8", "dx7", "dx6", "proxies"]
 
 def default(texture_type:str, extension:str = ".tga") -> str:
     return VMAT_DEFAULT_PATH.as_posix() + "/default" + texture_type + extension
@@ -553,9 +604,17 @@ def createSkyCubemap(json_collection: Path, maxFaceRes: int = 0):
             except Exception: continue
 
         pasteCoord, faceRotate = get_transform(face, int(faceParams[face].get('rotate') or 0))
+        faceScaleX = faceParams[face].get('scalex') or 1
+        faceScaleY = faceParams[face].get('scaley') or 1
         if hdrType != 'uncompressed':
-            if faceImage.width != maxFaceRes:  # scale to fit on the y axis
-                faceImage = faceImage.resize((maxFaceRes, round(faceImage.height * maxFaceRes/faceImage.width)), Image.BICUBIC)
+            if faceImage.width != maxFaceRes or (faceScaleX != 1 or faceScaleY != 1):
+                # scale to fit on the y axis
+                scaleFitY = faceImage.height * maxFaceRes / faceImage.width
+                # custom $basetexturetransform scaling
+                scaleCustom = (scaleFitY / faceScaleX) * faceScaleY
+                faceImage = faceImage.resize((maxFaceRes, round(scaleCustom)), Image.BICUBIC)
+                faceImage = faceImage.crop((0, 0, maxFaceRes, maxFaceRes))
+
             if faceRotate:
                 faceImage = faceImage.rotate(faceRotate)
 
@@ -826,8 +885,9 @@ vmt_to_vmat_pre: Callable[[], dict[ str, dict[str, tuple | None] ]] = lambda: {
 
     '$translucent':     ('F_TRANSLUCENT',           '1'),  # "F_BLEND_MODE 0" for projected_decals
     '$alphatest':       ('F_ALPHA_TEST',            '1'),
-    '$phong':           ('F_SPECULAR',              '1'),
-    '$envmap':          ('F_SPECULAR',              '1', [fix_envmap]),  # in "environment maps/metal" | "env_cubemap" F_SPECULAR_CUBE_MAP 1 // In-game Cube Map
+    '$notint':          ('F_NOTINT', '1') if CSGO_EXPORT_TOUCHSTONE else None,
+    '$phong':           ('F_SPECULAR_DIRECT' if CSGO_EXPORT_TOUCHSTONE else 'F_SPECULAR', '1'),
+    '$envmap':          ('F_SPECULAR_INDIRECT' if CSGO_EXPORT_TOUCHSTONE else 'F_SPECULAR', '1', [fix_envmap]),  # in "environment maps/metal" | "env_cubemap" F_SPECULAR_CUBE_MAP 1 // In-game Cube Map
     '$envmapanisotropy':('F_SPECULAR_CUBE_MAP_ANISOTROPIC_WARP', '1'), # requires F_ANISOTROPIC_GLOSS 1
     '$ssbump':          ('F_ENABLE_NORMAL_SELF_SHADOW', '1') if SBOX else None,
     '$selfillum':       ('F_SELF_ILLUM',            '1'),
@@ -846,11 +906,9 @@ vmt_to_vmat_pre: Callable[[], dict[ str, dict[str, tuple | None] ]] = lambda: {
     "$masks1":          ('F_MASKS_1',    '1') if DOTA2 else None,
     "$masks2":          ('F_MASKS_2',    '1') if DOTA2 else None,
     "$newlayerblending":('F_LAYER_BORDER_TINT', '2') if DOTA2 else \
-                        ('F_FANCY_BLENDING', '1') if STEAMVR else \
+                        ('F_FANCY_BLENDING', '1') if STEAMVR or CSGO_EXPORT_TOUCHSTONE else \
                         None,
-
-    #'$phong':           ('F_PHONG',                 '1'),
-    #'$vertexcolor:      ('F_VERTEX_COLOR',          '1'),
+    '$vertexcolor':      ('F_VERTEX_COLOR',          '1'),
 },
 
 'textures': {
@@ -1058,10 +1116,10 @@ vmt_to_vmat_pre: Callable[[], dict[ str, dict[str, tuple | None] ]] = lambda: {
 },
 
 'SystemAttributes': {
-    '$surfaceprop':     ('PhysicsSurfaceProperties', 'default', [str])
-    #'$surfaceprop2'
-    #'$surfaceprop3'
-    #'$surfaceprop4'
+    '$surfaceprop':     ('PhysicsSurfaceProperties', 'default', [str]),
+    '$surfaceprop2':    ('PhysicsSurfaceProperties2', 'default', [str]),
+    '$surfaceprop3':    ('PhysicsSurfaceProperties3', 'default', [str]),
+    '$surfaceprop4':    ('PhysicsSurfaceProperties4', 'default', [str]),
 },
 
 'texture_settings': {
@@ -1147,8 +1205,8 @@ def convertVmtToVmat():
                     outKey = vmat_layered_param(vmatTranslation.replacement)
 
                 if vmtKey.startswith('$basetexture'):
-                    if (sh.ADJ or sh.DOTA2) and outVal != default("_color"):
-                        set_texture_settings(outVal, mip_algorithm="Nice")
+                    if (sh.destmod >= sh.eS2Game.adj) and outVal != default("_color"):
+                        set_texture_settings(outVal, mip_algorithm="Nice", brightness=1.2)
 
                 if vmtKey in ('$normalmap', '$bumpmap2', '$normalmap2'):
                     if vmtVal == 'dev/flat_normal':
@@ -1242,7 +1300,7 @@ def convertVmtToVmat():
         if vmt.path.stem != "toolsblack":
             toolattributes["mapbuilder.nodraw"] = 1
 
-        if not vmt.path.stem.endswith("clip"):
+        if not vmt.path.stem.endswith("clip") and not vmt.path.stem.endswith("ladder"):
             toolattributes["mapbuilder.nonsolid"] = 1
 
         tags = list()
@@ -1308,6 +1366,9 @@ def convertSpecials():
             vmat.KeyValues['F_MULTIBLEND'] = 1  # 2 layers
         if vmt.shader == 'lightmapped_4wayblend':
             vmat.KeyValues['F_MULTIBLEND'] = 3 # 4 layers
+    elif CSGO_EXPORT_TOUCHSTONE:
+        if vmt.shader == 'worldvertextransition':
+            vmat.KeyValues['F_LAYERS'] = 1  # 2 layers
 
     # fix mod2x logic for projected_decals
     if vmt.shader == 'decalmodulate':
@@ -1359,8 +1420,6 @@ def collectSkybox(name:str, face: str, vmt: VMT):
 
     if (texture:= hdr_tex or hdr_compressed_tex or ldr_tex) is not None:
         face_collect_path = sh.output(legacy_skyfaces/name).with_suffix(".json")
-        if face_collect_path.is_file() and not OVERWRITE_VMAT:
-            return sh.skip('already-collected', face_collect_path)
         Collect = sh.GetJson(face_collect_path, bCreate = True)
 
         # First vmt to have $hdr decides hdr-ness
@@ -1390,6 +1449,10 @@ def collectSkybox(name:str, face: str, vmt: VMT):
             if(faceTransform.rotate != 0):
                 Collect[face]['rotate'] = faceTransform.rotate
                 sh.msg("Collecting", face, "transformation: rotate", Collect[face]['rotate'], 'degrees')
+            if(faceTransform.scale != (1,1)):
+                Collect[face]['scalex'] = faceTransform.scale[0]
+                Collect[face]['scaley'] = faceTransform.scale[1]
+                sh.msg("Collecting", face, "transformation: scale", Collect[face]['scalex'], Collect[face]['scaley'])
 
             if Collect[face]:
                 Collect[face]['path'] = path
